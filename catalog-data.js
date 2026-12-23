@@ -118,11 +118,11 @@ window.MIDFAKE_CATALOG = {
       status: "notes added",
       image: "images/Dark Wolf/DarkWolf.webp",
       imageAlt: "Add a clear photo of Dark Wolf DF145FS",
-      summary: "Placeholder",
+      summary: "Dark Wolf has a subtle midfake, make sure to ask for a facebolt code when purchasing one. If you know a this beyblade is from Hasbro, you don't have to worry about midfakes.",
       observations: [
         {
         component: "Fusion wheel",
-        note: "The midfake metal wheel has slightly worse molding and a bit of a shine to it compared to the authentic. It appears there are also just these random circles everywhere on the bottom of the midfake dark wheel.",
+        note: "The midfake metal wheel has slightly worse molding and a bit of a shine to it compared to the authentic.",
         midfakeImage: "images/Dark Wolf/mid.webp",
         midfakeImageAlt: "Add a close-up of the Dark Wolf fusion wheel",
         genuineImage: "images/Dark Wolf/gen.webp",
@@ -139,11 +139,11 @@ window.MIDFAKE_CATALOG = {
       status: "In progress",
       image: "images/Dark Bull/DarkBull.webp",
       imageAlt: "Add a clear photo of Dark Bull H145SD",
-      summary: "Placeholder",
+      summary: "Dark Bull has a subtle midfake, make sure to ask for a facebolt code when purchasing one. If you know a this beyblade is from Hasbro, you don't have to worry about midfakes.",
       observations: [
         {
         component: "Dark Metal wheel",
-        note: "The midfake metal wheel has slightly worse molding and a bit of a shine to it compared to the authentic. It appears there are also just these random circles everywhere on the bottom of the midfake dark wheel.",
+        note: "The midfake metal wheel has slightly worse molding and a bit of a shine to it compared to the authentic.",
         midfakeImage: "images/Dark Bull/mid.webp",
         midfakeImageAlt: "Add a close-up of the Dark Bull metal wheel",
         genuineImage: "images/Dark Bull/gen.webp",
@@ -486,7 +486,7 @@ window.MIDFAKE_CATALOG = {
       observations: [
         {
           component: "Dark metal wheel & Rubber flat tip",
-          note: "The midfake metal wheel has slightly worse molding and a bit of a shine to it compared to the authentic. It appears there are also just these random circles everywhere on the bottom of the midfake dark wheel. As seen in the reddit picture, the rubber flat tip is is flat compared to the genuine one.",
+          note: "The midfake metal wheel has slightly worse molding and a bit of a shine to it compared to the authentic.",
           midfakeImage: "images/Dark Capricorne/mid.webp",
           midfakeImageAlt: "Add a close-up of the Dark Capricorne dark metal wheel",
           genuineImage: "images/Dark Capricorne/gen.webp",
@@ -497,6 +497,62 @@ window.MIDFAKE_CATALOG = {
           sourceUrl2: "https://www.reddit.com/r/BeybladeMetal/comments/1fndh30/the_dark_capricorn_midfake/"
         }
 
+      ]
+    },
+    {
+      id: "Blitz Unicorno (Striker) 100RSF",
+      era: "metal-fury",
+      name: "Blitz Unicorno",
+      combo: "100RSF",
+      status: "Notes added",
+      image: "images/Blitz Unicorno/BlitzUnicorno.webp",
+      imageAlt: "Placeholder",
+      summary: "Blitz Unicorno is a popular sought after beyblade, making a midfake like a poison infecting the market, it can be identified in the following ways.",
+      observations: [
+        {
+          component: "Rubber semi-flat tip",
+          note: "Like rubber ball tips, the midfake rubber semi-flat tip has a line going through the middle of it, while the genuine one is smooth.",
+          midfakeImage: "images/Blitz Unicorno/mid.webp",
+          midfakeImageAlt: "Add a close-up of the Blitz Unicorno rubber semi-flat tip",
+          genuineImage: "images/Blitz Unicorno/gen.webp",
+          genuineImageAlt: "Add a close-up of the genuine Blitz Unicorno component 1.",
+          sourceLabel: "Beys and bricks reference",
+          sourceUrl: "https://beysandbricks.com/blitz-unicorno-100rsf-metal-fury-beyblade-bb-117/",
+          sourceLabel2: "Vinted bey seller reference",
+          sourceUrl2: "https://www.vinted.be/member/150480722"
+        }
+      ]
+    },
+    {
+      id: "Flash Sagittario 230WD",
+      era: "metal-fury",
+      name: "Flash Sagittario",
+      combo: "230WD",
+      status: "Notes added",
+      image: "images/Flash Sagittario/Flash_Sagittario_230WD.webp",
+      imageAlt: "Placeholder",
+      summary: "Flash Sagittario is a beyblade with a very subtle midfake, but it has some key red flags to look out for.",
+      observations: [
+        {
+          component: "Facebolt sticker",
+          note: "The midfake facebolt sticker has a slightly different texture and color compared to the genuine one.",
+          midfakeImage: "images/Flash Sagittario/mid.webp",
+          midfakeImageAlt: "Add a close-up of the Flash Sagittario facebolt sticker",
+          genuineImage: "images/Flash Sagittario/gen.webp",
+          genuineImageAlt: "Add a close-up of the genuine Flash Sagittario component 1.",
+          sourceLabel: "Reddit reference",
+          sourceUrl: "https://www.reddit.com/r/BeybladeMetal/comments/weh8qj/flash_sagittario_real_vs_midfake_comparison/"
+        },
+        {
+          component: "WD Tip",
+          note: "The WD performance tip is more rounded on the midfake version.",
+          midfakeImage: "images/Flash Sagittario/mid2.webp",
+          midfakeImageAlt: "Add a close-up of the Flash Sagittario WD tip",
+          genuineImage: "images/Flash Sagittario/gen2.webp",
+          genuineImageAlt: "Add a close-up of the genuine Flash Sagittario WD tip",
+          sourceLabel: "Reddit reference",
+          sourceUrl: "https://www.reddit.com/r/BeybladeMetal/comments/weh8qj/flash_sagittario_real_vs_midfake_comparison/"
+        }
       ]
     }
   ]
