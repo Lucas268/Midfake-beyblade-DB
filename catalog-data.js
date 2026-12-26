@@ -212,13 +212,13 @@ window.MIDFAKE_CATALOG = {
       observations: []
     },
     {
-      id: "Twisted Tempo 145WD",
+      id: "Twisted Tempo (Basalt Horogium) 145WD",
       era: "metal-masters",
-      name: "Twisted Tempo",
+      name: "Twisted Tempo (Basalt Horogium)",
       combo: "145WD",
       status: "notes added",
       image: "images/Twisted Tempo/Basalt_Horogium_145WD.webp",
-      imageAlt: "Add a clear photo of Twisted Tempo 145WD",
+      imageAlt: "Add a clear photo of Twisted Tempo (Basalt Horogium) 145WD",
       summary: "Twisted Tempo can clearly be identified by the molding issues on the bottom of the metal wheel, which are clearly visible in the pictures. The midfake also has a slightly different color and shine to it compared to the genuine one.",
       observations: [
         {
@@ -245,9 +245,9 @@ window.MIDFAKE_CATALOG = {
       observations: []
     },
     {
-      id: "Dark Gasher CH120FS",
+      id: "Dark Gasher (Cancer) CH120FS",
       era: "metal-fusion",
-      name: "Dark Gasher",
+      name: "Dark Gasher (Cancer)",
       combo: "CH120FS",
       status: "In progress",
       image: "images/Dark Gasher/DarkGasher.webp",
@@ -256,24 +256,24 @@ window.MIDFAKE_CATALOG = {
       observations: []
     },
     {
-      id: "Burn Fireblaze 135MS",
+      id: "Burn Fireblaze (Phoenix) 135MS",
       era: "metal-fusion",
-      name: "Burn Fireblaze",
+      name: "Burn Fireblaze (Phoenix)",
       combo: "135MS",
       status: "In progress",
       image: "images/Burn Phoenix (Fireblaze)/bey.jpg",
-      imageAlt: "Add a clear photo of Burn Fireblaze 135MS",
+      imageAlt: "Add a clear photo of Burn Fireblaze (Phoenix) 135MS",
       summary: "Placeholder",
       observations: []
     },
     {
-      id: "Earth Eagle 145WD",
+      id: "Earth Eagle (Aquila) 145WD",
       era: "metal-fusion",
-      name: "Earth Eagle",
+      name: "Earth Eagle (Aquila)",
       combo: "145WD",
       status: "In progress",
       image: "images/Earth Eagle/EarthEagle.jpg",
-      imageAlt: "Add a clear photo of Earth Eagle 145WD",
+      imageAlt: "Add a clear photo of Earth Eagle (Aquila) 145WD",
       summary: "Placeholder",
       observations: []
     },
@@ -300,13 +300,13 @@ window.MIDFAKE_CATALOG = {
       observations: []
     },
     {
-      id: "Evil Gemios DF145FS",
+      id: "Evil (Killer) Gemios DF145FS",
       era: "metal-fusion",
-      name: "Evil Gemios",
+      name: "Evil (Killer) Gemios",
       combo: "DF145FS",
       status: "In progress",
       image: "images/Evil Gemios/EvilGemios.webp",
-      imageAlt: "Add a clear photo of Evil Gemios DF145FS",
+      imageAlt: "Add a clear photo of Evil (Killer) Gemios DF145FS",
       summary: "Placeholder",
       observations: []
     },
@@ -375,9 +375,9 @@ window.MIDFAKE_CATALOG = {
       observations: []
     },
     {
-     id: "Ray Striker D125CS",
+     id: "Ray Striker (Unicorno) D125CS",
      era: "metal-masters",
-     name: "Ray Striker",
+     name: "Ray Striker (Unicorno)",
      combo: "D125CS",
      status: "in progress",
      image: "images/Ray Striker/RayUnicorno.webp",
@@ -502,7 +502,7 @@ window.MIDFAKE_CATALOG = {
     {
       id: "Blitz Unicorno (Striker) 100RSF",
       era: "metal-fury",
-      name: "Blitz Unicorno",
+      name: "Blitz Unicorno (Striker)",
       combo: "100RSF",
       status: "Notes added",
       image: "images/Blitz Unicorno/BlitzUnicorno.webp",
@@ -552,6 +552,38 @@ window.MIDFAKE_CATALOG = {
           genuineImageAlt: "Add a close-up of the genuine Flash Sagittario WD tip",
           sourceLabel: "Reddit reference",
           sourceUrl: "https://www.reddit.com/r/BeybladeMetal/comments/weh8qj/flash_sagittario_real_vs_midfake_comparison/"
+        }
+      ]
+    },
+    {
+      id: "Phantom Orion B:D",
+      era: "metal-fury",
+      name: "Phantom Orion",
+      combo: "B:D",
+      status: "Notes added",
+      image: "images/Phantom Orion/PhantomOrion_BD.webp",
+      imageAlt: "Placeholder",
+      summary: "Phantom Orion has a few noticable differences between the midfake and genuine version, the facebolt sticker is the most obvious one, but the metal wheel is also a good indicator.",
+      observations: [
+        {
+          component: "Facebolt sticker",
+          note: "The midfake facebolt sticker has a slightly different texture and color compared to the genuine one.",
+          midfakeImage: "images/Phantom Orion/mid.webp",
+          midfakeImageAlt: "Add a close-up of the Phantom Orion facebolt sticker",
+          genuineImage: "images/Phantom Orion/gen.webp",
+          genuineImageAlt: "Add a close-up of the genuine Phantom Orion component 1.",
+          sourceLabel: "Reddit reference",
+          sourceUrl: "https://www.reddit.com/r/BeybladeMetal/comments/viuwgx/finally_got_a_real_orion_today_i_have_to_say_the/"
+        },
+        {
+          component: "Phantom Metal wheel",
+          note: "The metal wheel detailing on the midfake is pretty much inaccurate to the authentic bey.",
+          midfakeImage: "images/Phantom Orion/mid3.webp",
+          midfakeImageAlt: "Add a close-up of the Phantom Orion Phantom Metal wheel",
+          genuineImage: "images/Phantom Orion/gen3.webp",
+          genuineImageAlt: "Add a close-up of the genuine Phantom Orion Phantom Metal wheel",
+          sourceLabel: "Reddit reference",
+          sourceUrl: "https://www.reddit.com/r/BeybladeMetal/comments/viuwgx/finally_got_a_real_orion_today_i_have_to_say_the/"
         }
       ]
     }
